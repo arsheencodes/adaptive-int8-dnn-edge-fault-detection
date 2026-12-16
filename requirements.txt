@@ -1,0 +1,4 @@
+numpy
+ai-edge-litert
+tensorflow
+scikit-learn

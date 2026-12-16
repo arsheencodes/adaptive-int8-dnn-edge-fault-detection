@@ -1,0 +1,9 @@
+{
+  "smoke_test": {
+    "prediction": 1,
+    "exit": 3,
+    "confidence": 0.9968709349632263,
+    "latency_ms": 1.9915660000151547
+  },
+  "note": "This is a smoke test, not an accuracy evaluation. A zero input does not represent a real bearing sample."
+}
